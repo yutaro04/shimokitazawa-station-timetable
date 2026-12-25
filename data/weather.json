@@ -1,12 +1,12 @@
 {
  "location": "世田谷区",
- "date": "2026-12-25",
- "weatherCode": 63,
- "weather": "雨",
- "tempMax": 7.2,
- "tempMin": 4.1,
- "sunrise": "06:48",
- "sunset": "16:33",
+ "date": "2026-12-26",
+ "weatherCode": 3,
+ "weather": "くもり",
+ "tempMax": 6.7,
+ "tempMin": 1.3,
+ "sunrise": "06:49",
+ "sunset": "16:34",
  "source": "Open-Meteo.com",
- "fetchedAt": "2026-12-24T23:59:24.791Z"
+ "fetchedAt": "2026-12-25T23:47:41.982Z"
 }
